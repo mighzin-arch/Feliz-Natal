@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Natal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="neve" aria-hidden="true"></div>
+
+  <main class="cartao">
+    <p class="tag">Feliz Natal!</p>
+    <div class="topo-carta">
+      <span class="selo-natal" aria-hidden="true">✦</span>
+      <p id="tag-topo" class="tag">Para uma pessoa incrível</p>
+    </div>
+    <h1 id="titulo-carta">Do seu "fã desesperado pra falar contigo"...</h1>
+    <p id="subtitulo-carta" class="subtitulo">antes de começar... É tu memo, Lili?</p>
+
+    <!-- ETAPA 1: PERGUNTA INICIAL DENTRO DA CARTA -->
+    <section id="etapa-bloqueio" class="bloco-etapa">
+      <p id="pergunta-bloqueio">Xêro no(a)...?</p>
+
+      <div class="opcoes-quiz" id="opcoes-bloqueio">
+        <button type="button" class="btn-opcao" data-correta="true">Zói</button>
+        <button type="button" class="btn-opcao" data-correta="false">Medula Espinhal</button>
+        <button type="button" class="btn-opcao" data-correta="false">Ligamento Cruzado Anterior</button>
+      </div>
+
+      <p>eu duvido acertar essa kkkk</p>
+      <p id="erro-bloqueio" class="erro-texto escondida">Ihhh sabe pouco demais</p>
+    </section>
+
+    <!-- ETAPA 2: CONTEÚDO PRINCIPAL (APARECE APÓS ACERTAR A ETAPA 1) -->
+    <div id="conteudo-carta" class="escondida">
+      <section class="grid-memorias">
+        <button
+          class="card"
+          type="button"
+          data-tipo="musica"
+          data-detalhe="Dear Soulmate, Laufey. Ela me lembra você.">
+          <span class="card-titulo">Música</span>
+          <span class="card-texto">Clica em mim, vai</span>
+        </button>
+
+        <button
+          class="card"
+          type="button"
+          data-tipo="loki"
+          data-src="loki.webp"
+          data-detalhe="É LOKI HHEHEH">
+          <span class="card-titulo">A gente</span>
+          <span class="card-texto">BORA, clica em MIM!</span>
+        </button>
+
+        <button
+          class="card"
+          type="button"
+          data-tipo="splash"
+          data-detalhe="Olha o splash de lembranças (temos poucas XD) — clica nelas!">
+          <span class="card-titulo">Lembranças</span>
+          <span class="card-texto">Tu vai clicar neles e não em mim?</span>
+        </button>
+      </section>
+
+      <section class="musica-box">
+        <button id="btn-musica" type="button">Tocar / Pausar música</button>
+        <audio id="player-musica" src="musica1.mp3" preload="none"></audio>
+      </section>
+
+      <section class="final-box">
+        <button id="btn-revelar" class="btn-destaque" type="button">Abrir texto especial</button>
+
+        <!-- ETAPA 3: QUIZ DO TEXTO NO LUGAR DO BOTÃO -->
+        <div id="quiz-texto" class="quiz-intermediario escondida">
+          <p class="tag">Caiu na pegadinha do Mário Games KKKKKKKKKKKk</p>
+          <p id="pergunta-texto">Qual tá escrita corretamente? seu papel é saber isso.</p>
+
+          <div class="opcoes-quiz" id="opcoes-texto">
+            <button type="button" class="btn-opcao" data-correta="false">Pneumosutramicroscopiosilicovulcanocanótico</button>
+            <button type="button" class="btn-opcao" data-correta="true">Pneumoultramicroscopicossilicovulcanoconiótico</button>
+            <button type="button" class="btn-opcao" data-correta="false">Pineumoultramicroscopiossilicovulcanocanoótico</button>
+          </div>
+
+          <p id="erro-texto" class="erro-texto escondida">Que decepção... sei nem o que dizer</p>
+        </div>
+
+        <!-- ETAPA 4: TEXTO FINAL -->
+        <div id="mensagem-final" class="mensagem escondida">
+          <p>
+            Oi, Emily...
+          </p>
+          <p>
+            Mais uma vez, cá estou eu escrevendo algo pra você. Uma atividade que, se Deus quiser, vai se repetir várias, e várias, e várias vezes, até que Jesus sinta nossa falta e nos leve de volta pro céu. Eu sei que os dias foram meio conturbados, que a gente se desentendeu um pouco, mas, Lili, eu quero te dizer o que eu disse e que ainda não disse nessa carta.
+            Quero dizer tudo que eu tenho guardado aqui.
+          </p>
+          <p>
+            De fato, quando você me disse que não conseguia sentir algo por mim por conta do seu bloqueio emocional, eu fiquei um tanto triste. Foi como se tudo tivesse ido pelo ralo de uma hora pra outra. Mas, de verdade, eu te entendo. Não quero que você force um sentimento que não existe por mim, e eu sei que você também jamais faria isso.
+          </p>
+          <p>
+            Enfim, essa carta não é pra falar sobre sentimento ruim. Eu quero falar o quanto você é especial, e sua incrível capacidade de mudar um dia qualquer pra um dos melhores dias de uma vida. E, falando nisso, o meu dia primeiro de dezembro foi incrível por sua causa. Eu cajo seu jeitinho extrovertido e descontraído de viver, eu cajo seu jeito de falar, eu cajo o jeito que você começa a contar uma história gigantesca ou explica um assunto extremamente complexo como se fosse conteúdo da pré escola. Eu cajo muito o jeito que você cita fatos aleatórios e simplesmente não consegue acabar uma conversa. Eu lembro que, quando a gente se conheceu, você disse "tchau, gente, adorei conhecer vocês" e, logo depois, foi se sentar em um banquinho (quase) literalmente do lado. Eu ri muito disso, porém, todo mundo do meu grupo começou a me zoar dizendo que eu tava apaixonado.
+          </p>
+          <p>
+            Eu realmente espero que você fique bem logo. Eu realmente gostaria de viver o resto da minha vida ao teu lado. Só de imaginar acordar com um xêro nos zói (kkk) me da vontade de continuar existindo nesse mundo complicado. Por mais que não seja recíproco, essa é a única vez que eu não me sinto mal por continuar tentando. Aliás, era pra ser um texto de natal, né?
+          </p>
+          <p>
+            Se o Papai Noel realmente existisse, eu nem sei o que eu pediria a ele. Não por falta de desejos, mas por excesso. Um desses desejos era você, e eu nem sabia que você existia. Você chegou igual um presente de tia que mora longe. Do nada, sem aviso, sem pedido, só desejo. Esses são sempre os melhores. Você é um presente de Deus, Emily. Não só pra mim, mas pra todos que te conhecem. 
+          </p>
+          <p>
+            Me perdoa pelas minhas falhas. Eu realmente quero ser alguém que valha a pena pra você. Acho que Deus nunca ouviu tanto sobre alguém quanto eu falo de você pra ele KKKK. 
+          </p>
+          <p>
+            Agora, pra finalizar... Lili, eu sei que tem muita complicação e burocracia pra ser me concebido o prazer de ser seu parceiro, mas eu tô disposto a enfrentar tudo, até esse bloqueio. Eu jogo vôlei, pô, quebrar bloqueio é minha especialidade XD.
+          </p>
+          <p>
+            Eu te cajo, não importam as dificuldades, porque nosso encontro não foi obra do acaso, e eu acredito fielmente que é o mano JC mexendo os pauzinhos lá em cima. Então, se Ele quiser, e que queira, eu espero ter um belo e longo futuro ao teu lado.
+          </p>
+          <p>
+            Feliz Natal, minha pikachuzinha, meu benzinho, minha queridíssima, que é maravilhosa e especial (em todos os sentidos).
+          </p>
+          <p>
+            Aliás, só pra saber. Tu tava na FICCA, né? kkk XÊEEEEEEEEERO!❤️
+          </p>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="camada-splash" class="camada-splash" aria-hidden="false"></div>
+
+    <div id="toast-musica" class="toast-musica escondida" aria-live="polite">
+    <img id="capa-disco" class="capa-disco" src="dearsoulmate.jpg" alt="Capa do disco" />
+    <div class="toast-musica-info">
+      <span class="toast-musica-rotulo">Tocando agora</span>
+      <span id="toast-musica-titulo" class="toast-musica-titulo">Dear Soulmate — Laufey</span>
+    </div>
+  </div>
+
+
+  <div id="preview-midia" class="preview-midia escondida" role="dialog" aria-modal="true">
+    <div id="preview-moldura" class="preview-moldura">
+      <button id="btn-fechar-preview" class="btn-fechar-preview" type="button">Fechar ✕</button>
+      <div id="preview-conteudo" class="preview-conteudo"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
